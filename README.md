@@ -1,5 +1,7 @@
 # 👋 Hey there, I'm Rohit Jain D  
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00CFFF&width=600&lines=AI+Explorer+%7C+Hackathon+Enthusiast+%7C+Open+Source+Contributor;Data+Science+Learner+%7C+Problem+Solver+%7C+Quick+Learner)](https://git.io/typing-svg)
+
 💻 **AI & Data Science Enthusiast** | 🚀 **Hackathon Explorer** | 🌱 **Lifelong Learner**  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/rohitjaind) 
@@ -72,11 +74,6 @@ Passionate about **AI and Data Science**, with hands-on experience in **machine 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ROHITJAIND&layout=compact&theme=radical)  
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=ROHITJAIND&theme=radical&hide_border=true)
-
----
-
-## 🐍 Contribution Fun  
-![snake gif](https://github.com/ROHITJAIND/ROHITJAIND/blob/output/github-contribution-grid-snake.svg)
 
 ---
 
